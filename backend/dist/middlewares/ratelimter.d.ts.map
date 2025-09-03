@@ -1,0 +1,1 @@
+{"version":3,"file":"ratelimter.d.ts","sourceRoot":"","sources":["../../src/middlewares/ratelimter.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,YAAY,EAAE,OAAO,EAAE,QAAQ,EAAE,MAAM,SAAS,CAAC;AAK/D,QAAA,MAAM,qBAAqB,GAAU,KAAK,OAAO,EAAE,KAAK,QAAQ,EAAE,MAAM,YAAY,4DAanF,CAAA;AACD,eAAe,qBAAqB,CAAC"}
